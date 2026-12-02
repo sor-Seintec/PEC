@@ -83,7 +83,7 @@ const groups = [
         items: [
             "Atestado médico", "Ausência médica", "Doação de sangue", 
             "TRE", "Falta médica", "Férias", "Feriado", "Licença médica", "Licença prêmio", 
-            "Ponto Facultativo", "Reunião"
+            "Ponto Facultativo", "Reunião", "Recesso"
         ]
     }
 ];
